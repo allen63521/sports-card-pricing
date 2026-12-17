@@ -1,0 +1,189 @@
+{
+  "as_of": "2026-12-17",
+  "currency": "USD",
+  "shipping_included": false,
+  "evidence": "Aggregator-only; original card images and transaction prices not independently verified. Partial visible coverage. Not a complete parallel pricebook.",
+  "records": [
+    {
+      "card": "2022 Bowman Draft CDA-CY Base auto",
+      "grade": "PSA 10",
+      "window_months": 6,
+      "sales": [
+        [
+          "2026-10-27",
+          300
+        ],
+        [
+          "2026-09-26",
+          200
+        ],
+        [
+          "2026-08-17",
+          400
+        ],
+        [
+          "2026-07-16",
+          345
+        ]
+      ],
+      "benchmark": 250,
+      "method": "lowest 2 of 4",
+      "source": "https://www.sportscardspro.com/game/baseball-cards-2022-bowman-draft-chrome-autographs/cole-young-cda-cy"
+    },
+    {
+      "card": "2022 Bowman Draft CDA-CY Base auto",
+      "grade": "PSA 9",
+      "window_months": 6,
+      "sales": [
+        [
+          "2026-11-16",
+          102
+        ],
+        [
+          "2026-11-14",
+          128
+        ],
+        [
+          "2026-08-25",
+          115
+        ]
+      ],
+      "benchmark": 108.5,
+      "method": "lowest 2 of 3",
+      "source": "https://www.sportscardspro.com/game/baseball-cards-2022-bowman-draft-chrome-autographs/cole-young-cda-cy"
+    },
+    {
+      "card": "2022 Bowman Draft CDA-CY Blue Refractor auto /150",
+      "grade": "PSA 10",
+      "window_months": 6,
+      "sales": [
+        [
+          "2026-09-17",
+          400
+        ],
+        [
+          "2026-09-16",
+          405
+        ],
+        [
+          "2026-09-07",
+          387
+        ],
+        [
+          "2026-09-06",
+          540
+        ],
+        [
+          "2026-09-01",
+          455
+        ],
+        [
+          "2026-08-16",
+          551
+        ],
+        [
+          "2026-08-02",
+          528
+        ],
+        [
+          "2026-07-18",
+          760
+        ],
+        [
+          "2026-07-04",
+          592
+        ],
+        [
+          "2026-06-29",
+          580
+        ]
+      ],
+      "benchmark": 397.33,
+      "method": "lowest 3 of 10",
+      "source": "https://courtyard.io/prices/baseball/2022-bowman-draft-chrome-draft-pick-autographs/cole-young-blue-refractor-cdacy"
+    },
+    {
+      "card": "2022 Bowman Draft CDA-CY Blue Wave auto /150",
+      "grade": "PSA 10",
+      "window_months": 6,
+      "sales": [
+        [
+          "2026-08-26",
+          442
+        ],
+        [
+          "2026-07-19",
+          650
+        ],
+        [
+          "2026-06-19",
+          500
+        ]
+      ],
+      "benchmark": 471,
+      "method": "lowest 2 of 3",
+      "source": "https://www.courtyard.io/prices/baseball/2022-bowman-draft-chrome-draft-pick-autographs/cole-young-blue-wave-refractor-cdacy"
+    },
+    {
+      "card": "2026 Topps Chrome RA-CY Refractor auto /499",
+      "grade": "Raw",
+      "window_months": 6,
+      "sales": [
+        [
+          "2026-12-09",
+          45
+        ],
+        [
+          "2026-12-03",
+          41
+        ],
+        [
+          "2026-11-30",
+          42
+        ],
+        [
+          "2026-11-30",
+          36.5
+        ],
+        [
+          "2026-11-26",
+          55
+        ],
+        [
+          "2026-11-08",
+          46
+        ],
+        [
+          "2026-10-24",
+          34.5
+        ],
+        [
+          "2026-10-02",
+          60
+        ],
+        [
+          "2026-09-26",
+          50
+        ],
+        [
+          "2026-09-22",
+          50
+        ]
+      ],
+      "benchmark": 37.33,
+      "method": "lowest 3 of 10; repeated MS2 title on Nov26/Nov8 may be same physical card; cannot confirm independence",
+      "source": "https://www.sportscardspro.com/game/baseball-cards-2026-topps-chrome-rookie-autograph/cole-young-refractor-ra-cy"
+    }
+  ],
+  "pending": [
+    {
+      "card": "2022 True Gold auto /50 PSA10",
+      "reason": "Sold search result 2026-07-24 $345 needs exact label/variant verification; retain pending, do not ignore merely because cheap. Other recorded 2026 sales $850–1200. No firm benchmark until mismatch resolved.",
+      "url": "https://www.ebay.com/itm/278195392667"
+    },
+    {
+      "card": "2026 TC base PSA9/PSA10 and parallel PSA grades",
+      "reason": "No exact-match graded transaction records established; model estimates must not substitute."
+    }
+  ]
+}

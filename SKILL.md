@@ -101,17 +101,31 @@ Show the prices used and the calculation. This is an attainable low-end benchmar
 
 Provide a candidate table with these fields (a linked comp table may hold the sale-level detail):
 
-| Exact card and listing link | Current ask/bid | Dated sold comps and sources | Benchmark calculation and confidence | Cheap-price threshold / max bid | Verdict |
-| --- | --- | --- | --- | --- | --- |
+| Exact card and listing link | Current ask/bid | Dated sold comps and sources | Benchmark calculation and confidence | Cheap-price threshold / max bid | Recommendation /10 and reason | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
 
 - Distinguish fixed-price opportunities from auctions. For auctions, show time remaining and a maximum bid; a low current bid is not a final purchase price.
 - Recheck that each listing is active and matches the card immediately before reporting. Redirected, ended, or generic product pages are not live opportunities. State scan coverage; a partial search cannot establish that no bargains exist anywhere.
 - This user's default is USD card price only, ignoring shipping because they have a US warehouse. Include US-only delivery listings where accessible. Honor later instructions that change this basis.
 - Report benchmarks even when no candidate qualifies. Do not place bids, buy, or send offers without explicit authorization for that action.
 
+### Auction Discovery and Tracking
+
+For every card scan, search auctions separately from fixed-price listings and maintain a distinct auction tracking pool, including promising listings whose benchmark is still pending. Read [the auction scan workflow](references/auction-scanning.md) for search coverage, identity checks, tracking fields, and bid-score rules.
+
+### Recommendation Strength (1–10)
+
+Give each scan candidate an integer recommendation score at its current asking price or proposed auction maximum, plus one short reason. This is a subjective buying-priority judgment, not a return forecast, probability, or mechanical discount score. Consider price versus sold benchmarks, evidence quality, core-card demand and liquidity, condition/autograph quality, seller risk, and this user's collection preferences. Keep confidence separate from the score. Do not inflate a score because an auction's current bid is low or a thin benchmark is high; explain when a different offer price would change the recommendation.
+
+- 9–10: exceptional opportunity with strong exact-match evidence and no material unresolved issues; 10 is rare, not risk-free.
+- 7–8: recommended at the stated price, with clear value and manageable limitations.
+- 5–6: reasonable PC purchase or conditional opportunity; limited price advantage or evidence.
+- 3–4: wait or negotiate; current price or uncertainty weakens the case.
+- 1–2: pass at the stated price; severe overpricing, condition issues, or material mismatch.
+
 ## Saved Personal Watchlist and Benchmarks
 
-For this user’s Merrill GPK / 2024 Lightboard scans, read [the dated insert benchmarks](references/merrill-insert-benchmarks.md) and its linked evidence. These are personal watchlist data, not universal pricing rules. Refresh current evidence; do not treat a saved snapshot as current market value.
+For this user’s scans, read [the personal watchlist](references/personal-scan-watchlist.json), including Cole Young’s 2022 Bowman Draft 1st Auto and 2026 Topps Chrome RC Auto. Benchmark status is explicit; inclusion does not imply completed pricing research. Cole Young’s partial dated evidence is in [the 2026-12-17 pricing snapshot](references/cole-young-pricing-20261217.json). For Merrill GPK / 2024 Lightboard, read [the dated insert benchmarks](references/merrill-insert-benchmarks.md) and its linked evidence. These are personal watchlist data, not universal pricing rules. Refresh current evidence; do not treat a saved snapshot as current market value.
 
 ## Output Shape
 

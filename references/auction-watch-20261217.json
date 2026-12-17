@@ -1,0 +1,143 @@
+{
+  "as_of": "2026-12-17 Asia/Taipei",
+  "currency": "USD",
+  "shipping_included": false,
+  "coverage": "All seven groups searched in Auction mode, ending soonest; new low-start listings also visible. Select fixed-price listings rechecked. Partial visible coverage only.",
+  "auctions": [
+    {
+      "id": "198871332205",
+      "card": "Merrill 2022 Bowman Chrome CPA-JME Atomic Auto /100 raw 005/100",
+      "bid": 7,
+      "bids": 1,
+      "end_local": "2026-12-21 08:14 Asia/Taipei",
+      "benchmark": null,
+      "reference_sales": [
+        [
+          "2026-10-12",
+          177.73
+        ],
+        [
+          "2026-02-27",
+          443
+        ]
+      ],
+      "source": "https://www.sportscardspro.com/game/baseball-cards-2022-bowman-chrome-prospect-autographs/jackson-merrill-atomic-refractor-cpa-jme",
+      "subjective_max_bid": 150,
+      "recommendation": 6,
+      "condition": "seller states near mint or better",
+      "status": "active detail verified; title incorrectly says Sapphire; specifics confirm Atomic CPA-JME /100",
+      "confidence": "low; only two raw sales in 12 months, no formal threshold",
+      "url": "https://www.ebay.com/itm/198871332205",
+      "score_basis": "buy recommendation at stated ceiling",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    },
+    {
+      "id": "860222553082",
+      "card": "Cole Young 2026 main TC RA-CY Refractor Auto /499 raw 113/499",
+      "bid": 2.25,
+      "bids": 2,
+      "end_local": "2026-12-21 11:18 Asia/Taipei",
+      "benchmark": 37.33,
+      "max_bid": 37,
+      "recommendation": 7,
+      "condition": "seller states near mint or better",
+      "status": "active detail verified",
+      "confidence": "low-to-moderate aggregator-only; latest 10 visible six-month records; lowest 34.50,36.50,41; original transactions unverified",
+      "source": "https://www.sportscardspro.com/game/baseball-cards-2026-topps-chrome-rookie-autograph/cole-young-refractor-ra-cy",
+      "url": "https://www.ebay.com/itm/860222553082",
+      "score_basis": "buy recommendation at stated ceiling",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    },
+    {
+      "id": "940169686391",
+      "card": "Cole Young 2026 main TC Refractor Auto /499 raw",
+      "bid": 1,
+      "bids": 1,
+      "end_local": "2026-12-22 09:54 Asia/Taipei",
+      "benchmark": null,
+      "reference_benchmark_near_mint": 37.33,
+      "max_bid": null,
+      "recommendation": 4,
+      "condition": "Excellent",
+      "status": "active detail verified; inspect condition before bid ceiling",
+      "url": "https://www.ebay.com/itm/940169686391",
+      "score_basis": "tracking priority only; no bid ceiling established",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    },
+    {
+      "id": "128255054244",
+      "card": "Cole Young 2026 main TC Teal Auto /299 raw",
+      "bid": 0.99,
+      "bids": 1,
+      "end_local": "2026-12-22 09:09 Asia/Taipei",
+      "benchmark": null,
+      "max_bid": null,
+      "recommendation": 4,
+      "condition": "Excellent",
+      "status": "active detail verified; exact sold sample not established",
+      "url": "https://www.ebay.com/itm/128255054244",
+      "score_basis": "tracking priority only; no bid ceiling established",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    },
+    {
+      "id": "840212820489",
+      "card": "Salas 2023 Bowman Chrome CPA-ESS Refractor Auto /499 raw 345/499",
+      "bid": 46,
+      "bids": 10,
+      "end_local": "2026-12-21 10:25 Asia/Taipei",
+      "benchmark": null,
+      "max_bid": null,
+      "recommendation": 4,
+      "status": "current search verified; prior detail lists Excellent; no condition-adjusted threshold. New raw comp $5.50 on July10 pending verification; do not silently discard.",
+      "url": "https://www.ebay.com/itm/840212820489",
+      "score_basis": "tracking priority only; no bid ceiling established",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    },
+    {
+      "id": "880212029449",
+      "card": "Merrill 2022 Bowman Chrome CPA-JME Base Auto raw",
+      "bid": 0.99,
+      "bids": 0,
+      "end_local": "2026-12-24 10:39 Asia/Taipei",
+      "benchmark": null,
+      "max_bid": null,
+      "recommendation": 4,
+      "status": "current search verified; prior detail lists Excellent; inspect condition before bidding.",
+      "url": "https://www.ebay.com/itm/880212029449",
+      "score_basis": "tracking priority only; no bid ceiling established",
+      "end_time_verification": "Inferred from eBay displayed weekday/time and current date; source timezone not independently established. Recheck exact timestamp/timezone before reminders or bidding."
+    }
+  ],
+  "fixed_price": [
+    {
+      "id": "287525347926",
+      "card": "Merrill 2024 TC Green Auto /99 raw",
+      "ask": 249.99,
+      "benchmark": 312.5,
+      "recommendation": 6,
+      "status": "active detail reverified",
+      "url": "https://www.ebay.com/itm/287525347926"
+    },
+    {
+      "id": "287700819063",
+      "card": "Merrill 2024 TC Lightboard 207 PSA9",
+      "ask": 200,
+      "benchmark": null,
+      "reference_sales": [
+        [
+          "2026-08-12",
+          190
+        ],
+        [
+          "2026-06-18",
+          245
+        ]
+      ],
+      "recommendation": 6,
+      "status": "active detail reverified",
+      "url": "https://www.ebay.com/itm/287700819063"
+    }
+  ],
+  "other_groups": "No matching GPK auction visible; Lightboard auction result was Bogaerts, excluded. Cole 2022 Orange PSA10 opening $1550, not identified as a bargain; aftermarket BD-112 autograph excluded.",
+  "actions": "Research only. No bids, offers, watchlist account changes, or notifications scheduled."
+}

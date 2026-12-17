@@ -38,6 +38,26 @@
       "product": "Topps Chrome Lightboard Logo",
       "cardNumber": "207",
       "scope": "非簽名；勿混Logofractor"
+    },
+    {
+      "year": 2022,
+      "player": "Cole Young",
+      "product": "Bowman Draft Chrome 1st Draft Pick Auto",
+      "cardNumber": "CDA-CY",
+      "scope": "Base及各平行；排除Class of 2022、Draft Night、後期Bowman及非原廠簽名",
+      "benchmarkStatus": "部分平行與評級已有暫定benchmark；其他仍待建立，需更新原始成交證據",
+      "identitySource": "https://www.sportscardspro.com/game/baseball-cards-2022-bowman-draft-chrome-autographs/cole-young-cda-cy",
+      "benchmarkReference": "cole-young-pricing-20261217.json"
+    },
+    {
+      "year": 2026,
+      "player": "Cole Young",
+      "product": "Topps Chrome Rookie Auto",
+      "cardNumber": "RA-CY",
+      "scope": "主系列Base及各平行；Update、Lava Lamp、Logofractor、Sapphire與插卡簽名另分組，不混用成交",
+      "benchmarkStatus": "部分平行與評級已有暫定benchmark；其他仍待建立，需更新原始成交證據",
+      "identitySource": "https://www.steelcitycollectibles.com/storage/pdf/product_checklists/2026-Topps-Chrome-Baseball-Checklist-Final.pdf",
+      "benchmarkReference": "cole-young-pricing-20261217.json"
     }
   ],
   "grades": [
@@ -45,5 +65,6 @@
     "PSA 9",
     "PSA 10"
   ],
-  "preferences": "新增非簽名插卡也掃裸卡及PSA9，不因PSA10評級自動優先；各評級獨立成交benchmark。"
+  "preferences": "新增非簽名插卡也掃裸卡及PSA9，不因PSA10評級自動優先；各評級獨立成交benchmark。",
+  "recommendationScale": "每張標的附1–10分推薦強度及理由，與成交證據信心分開。"
 }
