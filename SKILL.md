@@ -109,6 +109,10 @@ Provide a candidate table with these fields (a linked comp table may hold the sa
 - This user's default is USD card price only, ignoring shipping because they have a US warehouse. Include US-only delivery listings where accessible. Honor later instructions that change this basis.
 - Report benchmarks even when no candidate qualifies. Do not place bids, buy, or send offers without explicit authorization for that action.
 
+## Saved Personal Watchlist and Benchmarks
+
+For this user’s Merrill GPK / 2024 Lightboard scans, read [the dated insert benchmarks](references/merrill-insert-benchmarks.md) and its linked evidence. These are personal watchlist data, not universal pricing rules. Refresh current evidence; do not treat a saved snapshot as current market value.
+
 ## Output Shape
 
 Keep answers concise and decision-oriented. A useful answer usually includes:

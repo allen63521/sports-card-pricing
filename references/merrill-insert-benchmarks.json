@@ -1,0 +1,196 @@
+{
+  "as_of": "2026-12-17",
+  "timezone": "Asia/Taipei",
+  "currency": "USD",
+  "shipping_included": false,
+  "method": "Latest up to 10 exact-match visible sales in six months; extend to twelve if fewer than three. Lowest three mean at n=10, otherwise lowest two mean at n=3–9; n<3 leaves benchmark null. No extra discount.",
+  "evidence_quality": "All recorded values below remain aggregator-only. Original eBay sale pages were inaccessible during research; no primary transaction verification claimed.",
+  "entries": [
+    {
+      "card": "2025 Jackson Merrill Bowman Chrome GPK BGP-38 Action Jackson non-auto",
+      "grade": "Raw",
+      "window_months": 6,
+      "sample_count": 4,
+      "sales": [
+        {
+          "date": "2026-09-23",
+          "price": 243.46,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2025-bowman-chrome-gpk/jackson-merrill-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-08-27",
+          "price": 180,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2025-bowman-chrome-gpk/jackson-merrill-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-08-26",
+          "price": 182.5,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2025-bowman-chrome-gpk/jackson-merrill-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-07-17",
+          "price": 225,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2025-bowman-chrome-gpk/jackson-merrill-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        }
+      ],
+      "benchmark": 181.25,
+      "selected_low_prices": [
+        180,
+        182.5
+      ],
+      "status": "provisional_low_confidence",
+      "coverage": "visible records only; not a complete market census"
+    },
+    {
+      "card": "2025 Jackson Merrill Bowman Chrome GPK BGP-38 Action Jackson non-auto",
+      "grade": "PSA 9",
+      "window_months": 12,
+      "sample_count": 1,
+      "sales": [
+        {
+          "date": "2026-06-13",
+          "price": 290,
+          "source": "https://www.courtyard.io/prices/baseball/2025-bowman-chrome-bowman-gpk/jackson-merrill-action-jackson-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        }
+      ],
+      "benchmark": null,
+      "selected_low_prices": [],
+      "status": "insufficient_sample",
+      "coverage": "visible records only; not a complete market census"
+    },
+    {
+      "card": "2025 Jackson Merrill Bowman Chrome GPK BGP-38 Action Jackson non-auto",
+      "grade": "PSA 10",
+      "window_months": 6,
+      "sample_count": 3,
+      "sales": [
+        {
+          "date": "2026-11-25",
+          "price": 491,
+          "source": "https://www.courtyard.io/prices/baseball/2025-bowman-chrome-bowman-gpk/jackson-merrill-action-jackson-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-06-26",
+          "price": 400,
+          "source": "https://www.courtyard.io/prices/baseball/2025-bowman-chrome-bowman-gpk/jackson-merrill-action-jackson-bgp-38",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-10-08",
+          "price": 550,
+          "source": "https://gpkpriceguide.com/spec/garbage_pail_kids%7C2025%7Ctopps%7Cbowman_chrome_bowman_gpk%7Cbgp-38%7Cjackson_merrill_action_jackson",
+          "evidence": "aggregator record; original sale not independently verified"
+        }
+      ],
+      "benchmark": 445.5,
+      "selected_low_prices": [
+        400,
+        491
+      ],
+      "status": "provisional_low_confidence",
+      "coverage": "visible records only; not a complete market census",
+      "caveat": "Provisional union of three differently dated aggregator records. The $400 June 26 record appears at both sources and is counted once. Other records cannot be independently matched to original transactions; potential duplication or incorrect accepted-offer data remains unresolved. $445.50 is a working benchmark only, not a firm verified threshold."
+    },
+    {
+      "card": "2024 Jackson Merrill Topps Chrome Lightboard Logo 207 non-auto",
+      "grade": "Raw",
+      "window_months": 12,
+      "sample_count": 7,
+      "sales": [
+        {
+          "date": "2026-08-01",
+          "price": 174,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-07-19",
+          "price": 190,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-05-12",
+          "price": 299.99,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-05-11",
+          "price": 134.5,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-03-23",
+          "price": 180,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-01-27",
+          "price": 150,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-01-12",
+          "price": 121,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        }
+      ],
+      "benchmark": 127.75,
+      "selected_low_prices": [
+        121,
+        134.5
+      ],
+      "status": "provisional_low_confidence",
+      "coverage": "visible records only; not a complete market census",
+      "caveat": "Only two visible raw records in six months; extended to twelve. January 27 uses reported accepted price $150, not crossed-out $245."
+    },
+    {
+      "card": "2024 Jackson Merrill Topps Chrome Lightboard Logo 207 non-auto",
+      "grade": "PSA 9",
+      "window_months": 12,
+      "sample_count": 2,
+      "sales": [
+        {
+          "date": "2026-08-12",
+          "price": 190,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        },
+        {
+          "date": "2026-06-18",
+          "price": 245,
+          "source": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome/jackson-merrill-lightboard-logo-207",
+          "evidence": "aggregator record; original sale not independently verified"
+        }
+      ],
+      "benchmark": null,
+      "selected_low_prices": [],
+      "status": "insufficient_sample",
+      "coverage": "visible records only; not a complete market census",
+      "caveat": "Two PSA 9 records only. SGC 9 is excluded, not pooled. No firm threshold; reference range $190–245."
+    },
+    {
+      "card": "2024 Jackson Merrill Topps Chrome Lightboard Logo 207 non-auto",
+      "grade": "PSA 10",
+      "window_months": 12,
+      "sample_count": 0,
+      "sales": [],
+      "benchmark": null,
+      "selected_low_prices": [],
+      "status": "insufficient_sample",
+      "coverage": "visible records only; not a complete market census",
+      "caveat": "No visible PSA 10 sale within twelve months. Older 2024–2025 records and model estimates do not establish a current threshold. Sources disagree on the January 2025 accepted price; excluded as stale regardless."
+    }
+  ]
+}

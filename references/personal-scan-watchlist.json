@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-17",
+  "currency": "USD",
+  "shippingIncluded": false,
+  "benchmarkPolicy": "sports-card-pricing/SKILL.md: Sold Benchmarks for Card Scans",
+  "targets": [
+    {
+      "year": 2022,
+      "player": "Jackson Merrill",
+      "product": "Bowman Chrome Prospect Auto",
+      "cardNumber": "CPA-JME",
+      "scope": "各平行"
+    },
+    {
+      "year": 2024,
+      "player": "Jackson Merrill",
+      "product": "Topps Chrome Rookie Auto",
+      "cardNumber": "RA-JME",
+      "scope": "主系列各平行；排除Update、Logofractor、Sapphire"
+    },
+    {
+      "year": 2023,
+      "player": "Ethan Salas",
+      "product": "Bowman Chrome 1st Prospect Auto",
+      "cardNumber": "CPA-ESS",
+      "scope": "各平行"
+    },
+    {
+      "year": 2025,
+      "player": "Jackson Merrill",
+      "product": "Bowman Chrome Bowman GPK",
+      "cardNumber": "BGP-38",
+      "scope": "Action Jackson 非簽名插卡；簽名BGP-JM及特殊平行另分組"
+    },
+    {
+      "year": 2024,
+      "player": "Jackson Merrill",
+      "product": "Topps Chrome Lightboard Logo",
+      "cardNumber": "207",
+      "scope": "非簽名；勿混Logofractor"
+    }
+  ],
+  "grades": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+  ],
+  "preferences": "新增非簽名插卡也掃裸卡及PSA9，不因PSA10評級自動優先；各評級獨立成交benchmark。"
+}
