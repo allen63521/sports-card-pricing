@@ -71,6 +71,44 @@ When asked to benchmark a card within a set or series:
 
 For newly released products, say when data is thin. Acknowledge that early sales and active listings can be noisy, especially with low-numbered cards.
 
+## Sold Benchmarks for Card Scans
+
+Every buy/bid scan must include sold-price evidence for each candidate. Do not call a listing cheap from hierarchy, scarcity, an asking price, or an invented grade multiplier alone.
+
+### Comparable Sales and Sample
+
+- Match year, product, card number, factory autograph, parallel, and card grade. Keep Topps Chrome and Chrome Update separate, even when card numbers overlap. Keep true color separate from Shimmer/Wave/Lava, and raw, PSA 9, and PSA 10 separate. Auto 10 is not a card grade of 10; aftermarket signatures are not factory autos.
+- Use the latest up to 10 valid exact-match sales within six months. If fewer than three are available, extend to 12 months and identify older sales. Fix this sample before comparing the candidate's price; report the period, count, and whether coverage is partial. Flag major market changes rather than silently combining incompatible periods.
+- Show each comp's date, realized price, and source link. Distinguish directly verified sale records from aggregator-only evidence. For accepted offers, use the actual accepted price when available, not the crossed-out asking price.
+- Deduplicate transactions repeated across sources. Flag repeated resales of the same physical card. Exclude only demonstrable mismatches, damaged/incomplete examples, or erroneous records, explaining exclusions. Do not discard a sale merely because it is cheap; mark questionable records pending verification.
+- A single recent sale may be the user's own bargain purchase, not the market. User-reported approximate ranges remain contextual until the exact amount is confirmed; do not turn them into precise inputs.
+
+### Cheap-Price Calculation
+
+Use the arithmetic mean of the lowest few valid sales in the sample, with no additional arbitrary discount:
+
+| Valid sales (n) | Cheap-price benchmark |
+| --- | --- |
+| 10 | Mean of lowest 3 |
+| 5–9 | Mean of lowest 2 |
+| 3–4 | Mean of lowest 2; low confidence |
+| 1–2 | Reference sales only; insufficient for a firm threshold |
+| 0 | No exact-match sold benchmark available |
+
+Show the prices used and the calculation. This is an attainable low-end benchmark, not a market-average valuation or guaranteed resale price. When exact comps are insufficient, label any nearby-parallel comparison or subjective bid budget separately; never present an inferred estimate as a confirmed sold benchmark. Do not reverse-engineer a benchmark from the seller's ask or change the sample to make a listing qualify.
+
+### Required Scan Output
+
+Provide a candidate table with these fields (a linked comp table may hold the sale-level detail):
+
+| Exact card and listing link | Current ask/bid | Dated sold comps and sources | Benchmark calculation and confidence | Cheap-price threshold / max bid | Verdict |
+| --- | --- | --- | --- | --- | --- |
+
+- Distinguish fixed-price opportunities from auctions. For auctions, show time remaining and a maximum bid; a low current bid is not a final purchase price.
+- Recheck that each listing is active and matches the card immediately before reporting. Redirected, ended, or generic product pages are not live opportunities. State scan coverage; a partial search cannot establish that no bargains exist anywhere.
+- This user's default is USD card price only, ignoring shipping because they have a US warehouse. Include US-only delivery listings where accessible. Honor later instructions that change this basis.
+- Report benchmarks even when no candidate qualifies. Do not place bids, buy, or send offers without explicit authorization for that action.
+
 ## Output Shape
 
 Keep answers concise and decision-oriented. A useful answer usually includes:
